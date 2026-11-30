@@ -8,7 +8,7 @@
 
 td <- tempdir() # Se crea un directorio temporal
 
-tf <- "data/Base EUT 2012.zip"
+tf <- "data/raw/Base EUT 2012.zip"
 
 if (!file.exists(tf)) {
   url <- "https://github.com/christianjaviersalasmarquez/ut-ec-hombres-cocina/raw/main/data/Base%20EUT%202012.zip"
@@ -20,7 +20,7 @@ if (!file.exists(tf)) {
 
 EUT2012.f.name <- unzip(tf, list=TRUE)$Name[1] # El archivo SAV de la encuesta EUT 2012 es el primero
 
-unzip(tf, files=EUT2012.f.name, exdir=td, overwrite=TRUE)
+unzip(tf, files=EUT2012.f.name, exdir="data/raw", overwrite=TRUE) # Se extrae en data/raw para el siguiente script
 
-EUT2012.f.path <- file.path(td, EUT2012.f.name)
+EUT2012.f.path <- file.path("data/raw", EUT2012.f.name)
 

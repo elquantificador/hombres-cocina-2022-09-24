@@ -2,26 +2,29 @@
 ## ------------------------------ Librerías ---------------------------------- ##
 ## --------------------------------------------------------------------------- ##
 
-if(!require(tidyverse)) install.packages("tidyverse", repos = "http://cran.us.r-project.org")
-if(!require(haven)) install.packages("haven", repos = "http://cran.us.r-project.org")
-if(!require(readr)) install.packages("readr", repos = "http://cran.us.r-project.org")
-if(!require(radiant.data)) install.packages("radiant.data", repos = "http://cran.us.r-project.org")
-if(!require(foreign)) install.packages("foreign", repos = "http://cran.us.r-project.org")
-if(!require(patchwork)) install.packages("patchwork", repos = "http://cran.us.r-project.org")
-if(!require(survey)) install.packages("survey", repos = "http://cran.us.r-project.org")
-if(!require(srvyr)) install.packages("srvyr", repos = "http://cran.us.r-project.org")
+# Los paquetes se cargan con library(); si falta alguno, instálalo fuera del
+# pipeline (ver documentation/ficha.md)
+
+library(tidyverse)
+library(haven)
+library(readr)
+library(radiant.data)
+library(foreign)
+library(patchwork)
+library(survey)
+library(srvyr)
 
 
 ## --------------------------------------------------------------------------- ##
 ## ---------------------------- Bases de datos ------------------------------- ##
 ## --------------------------------------------------------------------------- ##
 
-# Lee la copia local de data/ y usa la URL solo si el archivo no está
-fuente_local <- function(archivo, url) if (file.exists(file.path("data", archivo))) file.path("data", archivo) else url
+# Lee la copia local de data/raw/ y usa la URL solo si el archivo no está
+fuente_local <- function(archivo, url) if (file.exists(file.path("data/raw", archivo))) file.path("data/raw", archivo) else url
 
 # 2012
 
-data_UT2012 <- read_sav(EUT2012.f.path)
+data_UT2012 <- read_sav("data/raw/Base EUT 2012.sav") # La extrae code/cleaning/00_download_eut_2012.R
 
 
 # 2019
@@ -168,3 +171,14 @@ levels(S51P2_UT2019$prov) <- c('Azuay','Bolívar','Cañar','Carchi','Cotopaxi','
                                'Pichincha','Tungurahua','Zamora Chinchipe','Galápagos','Sucumbíos','Orellana',
                                'Santo Domingo de los Tsáchilas','Santa Elena','Zonas no delimitadas')
 
+
+## --------------------------------------------------------------------------- ##
+## ------------------------------ Guardar ------------------------------------ ##
+## --------------------------------------------------------------------------- ##
+
+# Las bases limpias pasan al script de análisis
+
+dir.create("data/final", recursive = TRUE, showWarnings = FALSE)
+
+saveRDS(UT15_UT2012, "data/final/ut15_ut2012.rds")
+saveRDS(S51P2_UT2019, "data/final/s51p2_ut2019.rds")
