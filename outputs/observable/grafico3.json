@@ -1,0 +1,150 @@
+{
+  "id": "cocina-2022-grafico3",
+  "kind": "panel-ci",
+  "config": {
+    "title": "Promedio de horas semanales en cocinar o preparar alimentos en 2012 y 2019 (por provincia y por sexo)",
+    "mark": "bar",
+    "category_order": ["Azuay", "Guayas", "Pichincha"],
+    "value_domain": [0, 8],
+    "hide_value_axis": true,
+    "panel": "panel",
+    "category": "category",
+    "series": "series",
+    "value": "value",
+    "low": "low",
+    "high": "high",
+    "label": "label",
+    "panels": [
+      {
+        "id": "2012",
+        "title": "2012",
+        "note": "Fuente: Encuesta Específica de Uso del Tiempo EUT 2012"
+      },
+      {
+        "id": "2019",
+        "title": "2019",
+        "note": "Fuente: Encuesta Multipropósito 2019"
+      }
+    ],
+    "series_order": ["Hombre", "Mujer"],
+    "palette": {
+      "Hombre": "#647A8F",
+      "Mujer": "#FFAC8E"
+    },
+    "legend_title": "Sexo",
+    "value_label": "Promedio de horas semanales",
+    "decimals": 2,
+    "source_note": "Nota: Las barras de error representan intervalos de confianza de 95% para la media"
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "panel": "2012",
+      "category": "Azuay",
+      "series": "Hombre",
+      "value": 1.015,
+      "low": 0.8341,
+      "high": 1.196,
+      "label": "1,02"
+    },
+    {
+      "panel": "2012",
+      "category": "Azuay",
+      "series": "Mujer",
+      "value": 6.0716,
+      "low": 5.733,
+      "high": 6.4101,
+      "label": "6,07"
+    },
+    {
+      "panel": "2012",
+      "category": "Guayas",
+      "series": "Hombre",
+      "value": 0.5179,
+      "low": 0.42,
+      "high": 0.6157,
+      "label": "0,52"
+    },
+    {
+      "panel": "2012",
+      "category": "Guayas",
+      "series": "Mujer",
+      "value": 6.3604,
+      "low": 5.9767,
+      "high": 6.744,
+      "label": "6,36"
+    },
+    {
+      "panel": "2012",
+      "category": "Pichincha",
+      "series": "Hombre",
+      "value": 0.8409,
+      "low": 0.6897,
+      "high": 0.9921,
+      "label": "0,84"
+    },
+    {
+      "panel": "2012",
+      "category": "Pichincha",
+      "series": "Mujer",
+      "value": 5.9562,
+      "low": 5.5467,
+      "high": 6.3657,
+      "label": "5,96"
+    },
+    {
+      "panel": "2019",
+      "category": "Azuay",
+      "series": "Hombre",
+      "value": 1.7927,
+      "low": 1.4914,
+      "high": 2.094,
+      "label": "1,79"
+    },
+    {
+      "panel": "2019",
+      "category": "Azuay",
+      "series": "Mujer",
+      "value": 6.5371,
+      "low": 5.9228,
+      "high": 7.1513,
+      "label": "6,54"
+    },
+    {
+      "panel": "2019",
+      "category": "Guayas",
+      "series": "Hombre",
+      "value": 1.4495,
+      "low": 1.2884,
+      "high": 1.6107,
+      "label": "1,45"
+    },
+    {
+      "panel": "2019",
+      "category": "Guayas",
+      "series": "Mujer",
+      "value": 7.4231,
+      "low": 7.0316,
+      "high": 7.8146,
+      "label": "7,42"
+    },
+    {
+      "panel": "2019",
+      "category": "Pichincha",
+      "series": "Hombre",
+      "value": 1.8005,
+      "low": 1.5878,
+      "high": 2.0133,
+      "label": "1,8"
+    },
+    {
+      "panel": "2019",
+      "category": "Pichincha",
+      "series": "Mujer",
+      "value": 5.2492,
+      "low": 4.9077,
+      "high": 5.5906,
+      "label": "5,25"
+    }
+  ]
+}
