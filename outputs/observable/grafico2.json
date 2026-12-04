@@ -1,0 +1,305 @@
+{
+  "id": "cocina-2022-grafico2",
+  "kind": "panel-ci",
+  "config": {
+    "title": "Promedio de horas semanales en cocinar o preparar alimentos en 2012 y 2019 (por grupo de edad y por sexo)",
+    "mark": "bar-horizontal",
+    "category_order": ["Edad entre 12 y 19 años", "Edad entre 20 y 29 años", "Edad entre 30 y 39 años", "Edad entre 40 y 49 años", "Edad entre 50 y 59 años", "Edad entre 60 y 69 años", "Edad mayor a 70 años"],
+    "category_mobile_labels": {
+      "Edad entre 12 y 19 años": "12 a 19",
+      "Edad entre 20 y 29 años": "20 a 29",
+      "Edad entre 30 y 39 años": "30 a 39",
+      "Edad entre 40 y 49 años": "40 a 49",
+      "Edad entre 50 y 59 años": "50 a 59",
+      "Edad entre 60 y 69 años": "60 a 69",
+      "Edad mayor a 70 años": "70 o más"
+    },
+    "value_domain": [0, 12.5],
+    "value_ticks": [0, 4, 8, 12],
+    "height": 520,
+    "height_compact": 470,
+    "panel": "panel",
+    "category": "category",
+    "series": "series",
+    "value": "value",
+    "low": "low",
+    "high": "high",
+    "label": "label",
+    "panels": [
+      {
+        "id": "2012",
+        "title": "2012",
+        "note": "Fuente: Encuesta Específica de Uso del Tiempo EUT 2012"
+      },
+      {
+        "id": "2019",
+        "title": "2019",
+        "note": "Fuente: Encuesta Multipropósito 2019"
+      }
+    ],
+    "series_order": ["Hombre", "Mujer"],
+    "palette": {
+      "Hombre": "#647A8F",
+      "Mujer": "#FFAC8E"
+    },
+    "legend_title": "Sexo",
+    "value_label": "Promedio de horas semanales",
+    "decimals": 2,
+    "source_note": "Nota: Las barras de error representan intervalos de confianza de 95% para la media"
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "panel": "2012",
+      "category": "Edad entre 12 y 19 años",
+      "series": "Hombre",
+      "value": 0.3501,
+      "low": 0.2922,
+      "high": 0.4079,
+      "label": "0,35"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 12 y 19 años",
+      "series": "Mujer",
+      "value": 2.2812,
+      "low": 2.1158,
+      "high": 2.4466,
+      "label": "2,28"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 20 y 29 años",
+      "series": "Hombre",
+      "value": 0.5754,
+      "low": 0.4811,
+      "high": 0.6697,
+      "label": "0,58"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 20 y 29 años",
+      "series": "Mujer",
+      "value": 7.3888,
+      "low": 7.0556,
+      "high": 7.7221,
+      "label": "7,39"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 30 y 39 años",
+      "series": "Hombre",
+      "value": 0.8772,
+      "low": 0.7379,
+      "high": 1.0166,
+      "label": "0,88"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 30 y 39 años",
+      "series": "Mujer",
+      "value": 10.8835,
+      "low": 10.5244,
+      "high": 11.2427,
+      "label": "10,88"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 40 y 49 años",
+      "series": "Hombre",
+      "value": 0.9644,
+      "low": 0.7928,
+      "high": 1.1361,
+      "label": "0,96"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 40 y 49 años",
+      "series": "Mujer",
+      "value": 10.8894,
+      "low": 10.5016,
+      "high": 11.2772,
+      "label": "10,89"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 50 y 59 años",
+      "series": "Hombre",
+      "value": 1.1631,
+      "low": 0.9805,
+      "high": 1.3458,
+      "label": "1,16"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 50 y 59 años",
+      "series": "Mujer",
+      "value": 10.8789,
+      "low": 10.4411,
+      "high": 11.3168,
+      "label": "10,88"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 60 y 69 años",
+      "series": "Hombre",
+      "value": 1.3683,
+      "low": 1.113,
+      "high": 1.6237,
+      "label": "1,37"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad entre 60 y 69 años",
+      "series": "Mujer",
+      "value": 10.1471,
+      "low": 9.6063,
+      "high": 10.6878,
+      "label": "10,15"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad mayor a 70 años",
+      "series": "Hombre",
+      "value": 1.7792,
+      "low": 1.4889,
+      "high": 2.0695,
+      "label": "1,78"
+    },
+    {
+      "panel": "2012",
+      "category": "Edad mayor a 70 años",
+      "series": "Mujer",
+      "value": 7.5405,
+      "low": 7.0411,
+      "high": 8.04,
+      "label": "7,54"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 12 y 19 años",
+      "series": "Hombre",
+      "value": 0.8106,
+      "low": 0.708,
+      "high": 0.9131,
+      "label": "0,81"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 12 y 19 años",
+      "series": "Mujer",
+      "value": 2.2281,
+      "low": 2.0801,
+      "high": 2.376,
+      "label": "2,23"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 20 y 29 años",
+      "series": "Hombre",
+      "value": 1.4231,
+      "low": 1.2892,
+      "high": 1.557,
+      "label": "1,42"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 20 y 29 años",
+      "series": "Mujer",
+      "value": 5.6376,
+      "low": 5.3455,
+      "high": 5.9296,
+      "label": "5,64"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 30 y 39 años",
+      "series": "Hombre",
+      "value": 1.658,
+      "low": 1.5049,
+      "high": 1.811,
+      "label": "1,66"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 30 y 39 años",
+      "series": "Mujer",
+      "value": 8.4174,
+      "low": 8.0611,
+      "high": 8.7737,
+      "label": "8,42"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 40 y 49 años",
+      "series": "Hombre",
+      "value": 1.7938,
+      "low": 1.6259,
+      "high": 1.9617,
+      "label": "1,79"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 40 y 49 años",
+      "series": "Mujer",
+      "value": 8.5889,
+      "low": 8.2575,
+      "high": 8.9204,
+      "label": "8,59"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 50 y 59 años",
+      "series": "Hombre",
+      "value": 1.9539,
+      "low": 1.7499,
+      "high": 2.158,
+      "label": "1,95"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 50 y 59 años",
+      "series": "Mujer",
+      "value": 8.4355,
+      "low": 8.0869,
+      "high": 8.784,
+      "label": "8,44"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 60 y 69 años",
+      "series": "Hombre",
+      "value": 2.2922,
+      "low": 2.0338,
+      "high": 2.5507,
+      "label": "2,29"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad entre 60 y 69 años",
+      "series": "Mujer",
+      "value": 7.9898,
+      "low": 7.5876,
+      "high": 8.3919,
+      "label": "7,99"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad mayor a 70 años",
+      "series": "Hombre",
+      "value": 2.1604,
+      "low": 1.9168,
+      "high": 2.4039,
+      "label": "2,16"
+    },
+    {
+      "panel": "2019",
+      "category": "Edad mayor a 70 años",
+      "series": "Mujer",
+      "value": 5.6112,
+      "low": 5.247,
+      "high": 5.9754,
+      "label": "5,61"
+    }
+  ]
+}

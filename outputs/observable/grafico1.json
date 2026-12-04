@@ -1,0 +1,79 @@
+{
+  "id": "cocina-2022-grafico1",
+  "kind": "panel-ci",
+  "config": {
+    "title": "Promedio de horas semanales en cocinar o preparar alimentos en 2012 y 2019 (por sexo)",
+    "mark": "bar",
+    "category_order": ["Hombre", "Mujer"],
+    "bar_width": 0.5,
+    "value_domain": [0, 8.5],
+    "hide_value_axis": true,
+    "panel": "panel",
+    "category": "category",
+    "series": "series",
+    "value": "value",
+    "low": "low",
+    "high": "high",
+    "label": "label",
+    "panels": [
+      {
+        "id": "2012",
+        "title": "2012",
+        "note": "Fuente: Encuesta Específica de Uso del Tiempo EUT 2012"
+      },
+      {
+        "id": "2019",
+        "title": "2019",
+        "note": "Fuente: Encuesta Multipropósito 2019"
+      }
+    ],
+    "series_order": ["Hombre", "Mujer"],
+    "palette": {
+      "Hombre": "#647A8F",
+      "Mujer": "#FFAC8E"
+    },
+    "legend_title": "Sexo",
+    "value_label": "Promedio de horas semanales",
+    "decimals": 2,
+    "source_note": "Nota: Las barras de error representan intervalos de confianza de 95% para la media"
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "panel": "2012",
+      "category": "Hombre",
+      "series": "Hombre",
+      "value": 0.6335,
+      "low": 0.5916,
+      "high": 0.6755,
+      "label": "0,63"
+    },
+    {
+      "panel": "2012",
+      "category": "Mujer",
+      "series": "Mujer",
+      "value": 6.2419,
+      "low": 6.1042,
+      "high": 6.3795,
+      "label": "6,24"
+    },
+    {
+      "panel": "2019",
+      "category": "Hombre",
+      "series": "Hombre",
+      "value": 1.5873,
+      "low": 1.509,
+      "high": 1.6656,
+      "label": "1,59"
+    },
+    {
+      "panel": "2019",
+      "category": "Mujer",
+      "series": "Mujer",
+      "value": 6.4308,
+      "low": 6.2703,
+      "high": 6.5913,
+      "label": "6,43"
+    }
+  ]
+}
