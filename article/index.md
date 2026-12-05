@@ -13,7 +13,7 @@ tags:
 - Uso del tiempo
 - INEC
 description: Comparamos el tiempo semanal que hombres y mujeres dedican a cocinar o preparar alimentos en Ecuador, con datos de 2012 y 2019.
-doc_id: QNT-9D91-2AE3-006D
+doc_id: QNT-E8A0-6646-5F6A
 edition: Julio 2022-Enero 2023
 nocite: '@*'
 bibliography: references.bib
